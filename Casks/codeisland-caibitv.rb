@@ -1,10 +1,10 @@
 cask "codeisland-caibitv" do
-  version "1.0.41.3"
-  sha256 "bbc6a7b32bb19ba7b8affebbdde008d47156a58779acf4c7bcc982a4bd6be9fd"
+  version "1.0.43.1"
+  sha256 "93ee1744d3a041f6c820fc8d2ea4840b51cf7d609f8f500a2695c78a0f06f4ad"
 
   url "https://github.com/CAIBITV/CodeIsland/releases/download/v#{version}/CodeIsland.dmg"
   name "CodeIsland (CAIBITV)"
-  desc "刘海屏 AI 编程助手状态面板，显示会话 token 用量与估算速度"
+  desc "刘海屏 AI 编程助手状态面板（基于上游 main 构建，含 Antigravity PreToolUse 修复）"
   homepage "https://github.com/CAIBITV/CodeIsland"
 
   depends_on arch: :arm64
